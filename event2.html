@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        header{
+            height: 250px;
+            background-color: antiquewhite;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+        main{
+            height: 250px;
+            background-color: aliceblue;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .output{
+            height: 100px;
+            width: 400px;
+            background-color: whitesmoke;
+            border-radius: 14px;
+            box-shadow: 1px 2px 3px black;
+            overflow: hidden;
+        }
+        #lab{
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 1px 2px 3px black;
+            letter-spacing: 2px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-transform: uppercase;
+        }
+
+        #inp1{
+            padding: 5px;
+            border: none;
+            box-shadow: 1px 2px 3px blueviolet;
+            border-radius: 10px;
+        }
+        #btnn{
+            border: none;
+            border-radius: 9px;
+            padding: 4px 8px;
+            background-color: rgb(35, 106, 229);
+            color: white;
+            font-size: 10px;
+            cursor: pointer;
+            box-shadow: 1px 2px 3px black;
+            text-transform: uppercase;
+            scale: 1;
+            transition: all 0.3s ease-in-out;
+        }
+        #btnn:hover{
+            scale: 1.1;
+            background-color: rgb(12, 61, 132);
+            transition: all 0.3s ease-in-out;
+        }
+         
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Event Listener</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis ipsam nam debitis voluptatum quos sapiente?</p>
+        <button class="btn" id="btnn" >get started</button>
+        <button class="btn2" id="btnn" onclick="a1()" onclick="a2()" > get in </button>
+        <button class="btn3" id="btnn" > button 3</button>
+    </header>
+
+   <main>
+    <h1>keybord event</h1>
+    <label for="inp1" id="lab">Enter text:</label>
+     <input type="text" id="inp1">
+   
+    <div class="output">
+        
+    </div>
+</main>
+
+ 
+ <script src="event2.js"></script>
+</body>
+</html>
